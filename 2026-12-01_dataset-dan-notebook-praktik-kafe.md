@@ -2,6 +2,9 @@
 created_at: 2026-12-01
 topic: "Praktik Pertemuan 10: Dataset Kafe & Notebook Forecasting untuk Pemula"
 tags: [data-science, supervised-learning, forecasting, praktikum, dataset-sintetis, linear-regression, lag-features, baseline-naif, pertemuan-10]
+source_urls:
+  - "https://github.com/XsafiD/dataset-cafe-forecasting"
+  - "https://raw.githubusercontent.com/XsafiD/dataset-cafe-forecasting/refs/heads/main/kafe_penjualan_harian.csv"
 related_files:
   - "[Dataset CSV](./kafe_penjualan_harian.csv)"
   - "[Notebook Praktik](./praktik-forecasting-kafe.ipynb)"
@@ -27,12 +30,14 @@ ai_model: "GLM 5.3 (Zhipu AI)"
 
 | File | Keterangan |
 |---|---|
-| `kafe_penjualan_harian.csv` | Dataset sintetis penjualan kafe, 365 baris (1 Des 2025 – 30 Nov 2026) |
-| `praktik-forecasting-kafe.ipynb` | Notebook praktik 8 bagian, komentar bahasa Indonesia, terverifikasi Run-All |
+| `kafe_penjualan_harian.csv` | Dataset sintetis penjualan kafe, 365 baris (1 Des 2025 – 30 Nov 2026) — **dipublikasikan publik di [repo GitHub](https://github.com/XsafiD/dataset-cafe-forecasting)** |
+| `praktik-forecasting-kafe.ipynb` | Notebook praktik 8 bagian, komentar bahasa Indonesia, terverifikasi Run-All — memuat data **langsung dari URL GitHub** (Colab-ready) |
 
 **Dependensi notebook:** hanya `pandas`, `numpy`, `matplotlib`, `scikit-learn` — semua tersedia di Colab & Jupyter standar. Tidak perlu ARIMA/Prophet/pmdarima.
 
 ## 2. Deskripsi Dataset
+
+**Publikasi:** https://github.com/XsafiD/dataset-cafe-forecasting (raw URL dipakai langsung oleh notebook)
 
 **Skema:**
 
@@ -77,7 +82,7 @@ ai_model: "GLM 5.3 (Zhipu AI)"
 - Koefisien terbaca: promo **+36**, hari libur **+51**, weekend **+46**, hujan **−0.6/mm**
 - Prediksi 1 Des 2026: **±107 cangkir** (data terakhir 30 Nov = 103, Senin)
 
-> ✅ Validasi `nbformat`: VALID (33 cells). Path CSV di notebook relatif — file `.ipynb` dan `.csv` harus tetap **dalam satu folder**.
+> ✅ Validasi `nbformat`: VALID (33 cells). Notebook memuat data langsung dari URL GitHub publik — **bisa dijalankan di Google Colab tanpa mengunggah apa pun**; untuk pemakaian offline, unduh CSV lalu ganti `URL_DATA` menjadi path lokal.
 
 ## 5. Poin Bercerita untuk Presentasi (Nanti Dipakai di PPT)
 
