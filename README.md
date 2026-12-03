@@ -86,6 +86,24 @@ jupyter lab praktik-forecasting-kafe.ipynb
 
 ---
 
+## 🎓 Dataset Latihan: Omzet Bulanan (soal latihan audiens)
+
+Setelah sesi utama, audiens naik level: dari menebak **besok** (data harian) ke menebak **bulan depan** (data bulanan).
+
+| | |
+|---|---|
+| **File** | [`kafe_omzet_bulanan.csv`](./kafe_omzet_bulanan.csv) |
+| **Raw URL** | `https://raw.githubusercontent.com/XsafiD/dataset-cafe-forecasting/refs/heads/main/kafe_omzet_bulanan.csv` |
+| **Notebook** | [`latihan-forecasting-bulanan-kafe.ipynb`](./latihan-forecasting-bulanan-kafe.ipynb) — berisi **Bagian 0** saja; Bagian 1 dst. adalah tugas peserta (naskah soal terpisah) |
+| **Colab** | [buka di Colab](https://colab.research.google.com/github/XsafiD/dataset-cafe-forecasting/blob/main/latihan-forecasting-bulanan-kafe.ipynb) |
+| **Periode** | Jan 2022 – Nov 2026 (**59 baris**; Des 2026 sengaja absen — itulah tebakan peserta) |
+| **Target** | `omzet_juta` (omzet bulanan, juta rupiah) |
+| **Reproducible** | Ya — seed 42 |
+
+**Pola yang ditanamkan:** tren +1.5%/tahun · musiman bulanan (Des 1.18×, Jul 1.12×, Jan–Feb ±0.9×) · **Ramadan −15% yang berGESER antar tahun** (2022: Apr → 2025: Mar → 2026: Feb–Mar) · promo +8% · noise ±4%.
+
+---
+
 ## 📚 Peta Materi
 
 Notebook ini adalah versi sederhana dari materi Pertemuan 10. Versi riset lengkap (ARIMA, Holt-Winters, Prophet, deep learning, conformal prediction) ada di makalah & riset terpisah di repositori mata kuliah.
